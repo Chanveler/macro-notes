@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr"><head><title>검증실 2026-12-10</title><meta charset="utf-8"/><link rel="preload" href="../index-bba1f49d.css" as="style"/><link rel="preload" href="../prescript-2bfc6315.js" as="script"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto Sans KR:wght@400;700&amp;family=Noto Sans KR:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="매크로 노트 — 나만의 매크로 애널리스트"/><meta property="og:title" content="검증실 2026-12-10"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="검증실 2026-12-10"/><meta name="twitter:description" content="검증실 2026-12-10 검토 대상: 데이터/gate.json(2026-12-10 00:40 생성), 데이터/gate.py, 판정 «미국·코스피 줄일 신호 켜짐(12/07부터), 기준 대비 −5%p». 검토 시각: 2026-12-10 01시(KST)."/><meta property="og:description" content="검증실 2026-12-10 검토 대상: 데이터/gate.json(2026-12-10 00:40 생성), 데이터/gate.py, 판정 «미국·코스피 줄일 신호 켜짐(12/07부터), 기준 대비 −5%p». 검토 시각: 2026-12-10 01시(KST)."/><meta property="og:image:alt" content="검증실 2026-12-10 검토 대상: 데이터/gate.json(2026-12-10 00:40 생성), 데이터/gate.py, 판정 «미국·코스피 줄일 신호 켜짐(12/07부터), 기준 대비 −5%p». 검토 시각: 2026-12-10 01시(KST)."/><meta property="og:image" content="https://chanveler.github.io/macro-notes/static/og-image.png"/><meta property="og:image:url" content="https://chanveler.github.io/macro-notes/static/og-image.png"/><meta name="twitter:image" content="https://chanveler.github.io/macro-notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="chanveler.github.io/macro-notes"/><meta property="og:url" content="https://chanveler.github.io/macro-notes/설계/검증실-2026-12-10"/><meta property="twitter:url" content="https://chanveler.github.io/macro-notes/설계/검증실-2026-12-10"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="검증실 2026-12-10 검토 대상: 데이터/gate.json(2026-12-10 00:40 생성), 데이터/gate.py, 판정 «미국·코스피 줄일 신호 켜짐(12/07부터), 기준 대비 −5%p». 검토 시각: 2026-12-10 01시(KST)."/><meta name="generator" content="Quartz"/><link href="../index-bba1f49d.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-735924e0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-589c1cea.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-bbc3f7c0.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-2911f5d1.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-e427079e.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-53b25b2b.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-c93c6a44.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-8a06014f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-77d6a441.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-6ee21cee.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-b43df3ac.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-34bdfded.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-9406c2cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-642859cd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-4abc06bd.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-274a3dfe.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-94cb6c84.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-02d2a92c.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../component-7262b5a7.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-a5c806d2.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-0be4fa7f.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-d2eefd3a.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-89d3cd78.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-c59b0295.css" rel="stylesheet" type="text/css" data-persist="true"/><link href="../static/resource-style-68151ba9.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript-2bfc6315.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() }).catch(e => { console.warn("[Quartz] Could not load ../static/contentIndex.json (" + e.message + "); is configuration.contentIndex disabled?"); return {} });window.quartzStaticUrl = new URL("../static/", location.href).href</script><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto%20Sans%20KR%3Aital%2Cwght%400%2C400%3B0%2C600%3B0%2C700%3B1%2C400%3B1%2C600%3B1%2C700&amp;family=IBM%20Plex%20Mono%3Awght%40400%3B600&amp;display=swap"/></head><body data-slug="설계/검증실-2026-12-10" data-basepath="/macro-notes"><div id="quartz-root" class="page" data-frame="default"><div id="quartz-body"><div class="left sidebar" data-sidebar-mode="fit"><h2 class="page-title" data-quartz-plugin="page-title" data-quartz-component="PageTitle"><a href="..">매크로 노트 — 나만의 매크로 애널리스트</a></h2><div class="mobile-only"><div class="spacer" data-quartz-plugin="spacer" data-quartz-component="Spacer"></div></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 0.5rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search" data-quartz-plugin="search" data-quartz-component="Search"><button class="search-button" aria-label="검색" aria-expanded="false"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>검색</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="검색어를 입력하세요" placeholder="검색어를 입력하세요"/><div class="search-layout" data-preview="true" data-field-priority="[&quot;title&quot;,&quot;content&quot;,&quot;tags&quot;]"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode" aria-label="다크 모드" data-quartz-plugin="darkmode" data-quartz-component="Darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="다크 모드"><title>다크 모드</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="라이트 모드"><title>라이트 모드</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode" aria-label="리더 모드" data-quartz-plugin="reader-mode" data-quartz-component="ReaderMode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="리더 모드"><title>리더 모드</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer nav-files-container" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let sa=(a.slugSegments||[]).map(s=>String(s).normalize(\&quot;NFC\&quot;)).filter((s,i,arr)=>!(s===\&quot;index\&quot;&amp;&amp;i===arr.length-1)),sb=(b.slugSegments||[]).map(s=>String(s).normalize(\&quot;NFC\&quot;)).filter((s,i,arr)=>!(s===\&quot;index\&quot;&amp;&amp;i===arr.length-1));if(sa.length===2&amp;&amp;sb.length===2){let ORD=[\&quot;\\uC124\\uBA85\\uC11C\&quot;,\&quot;\\uC9C0\\uD45C\\uD310\&quot;,\&quot;\\uAD6D\\uB0B4\\uAE30\\uC5C5\&quot;,\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;,\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;,\&quot;\\uB378\\uD0C0\&quot;],ka=a.isFolder||a.isVirtual?Math.max(ORD.indexOf(String(a.slugSegment||sa[sa.length-1]||\&quot;\&quot;).normalize(\&quot;NFC\&quot;)),ORD.indexOf(String(a.displayName||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).replace(\&quot;\\uC0B0\\uC5C5 \\uB9AC\\uD3EC\\uD2B8\&quot;,\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;))):-2,kb=b.isFolder||b.isVirtual?Math.max(ORD.indexOf(String(b.slugSegment||sb[sb.length-1]||\&quot;\&quot;).normalize(\&quot;NFC\&quot;)),ORD.indexOf(String(b.displayName||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).replace(\&quot;\\uC0B0\\uC5C5 \\uB9AC\\uD3EC\\uD2B8\&quot;,\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;))):-2,ra=!a.isFolder&amp;&amp;/^00_/.test(sa[sa.length-1])?0:ka>=0?1+ka:ka===-1?20:30,rb=!b.isFolder&amp;&amp;/^00_/.test(sb[sb.length-1])?0:kb>=0?1+kb:kb===-1?20:30;if(ra!==rb)return ra-rb}let ia=sa.lastIndexOf(\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;),ib=sb.lastIndexOf(\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;);if(ia>=0&amp;&amp;ia&lt;sa.length-1&amp;&amp;ib>=0&amp;&amp;ib&lt;sb.length-1){let ka=a.isFolder?Math.min(999,...(a.children||[]).map(c=>parseInt(c.slugSegment,10)).filter(x=>!isNaN(x))):parseInt(sa[sa.length-1],10),kb=b.isFolder?Math.min(999,...(b.children||[]).map(c=>parseInt(c.slugSegment,10)).filter(x=>!isNaN(x))):parseInt(sb[sb.length-1],10);if(!isNaN(ka)&amp;&amp;!isNaN(kb)&amp;&amp;ka!==kb)return ka-kb}return!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?(a.displayName||\&quot;\&quot;).localeCompare(b.displayName||\&quot;\&quot;,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1}&quot;,&quot;filterFn&quot;:&quot;(node) => node.slugSegment !== \&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>{let W=typeof window&lt;\&quot;u\&quot;?window:null,VF=\&quot;_\\uC0B0\\uC5C5\\uB9AC\\uD3EC\\uD2B8\&quot;;W&amp;&amp;!W.__exNav&amp;&amp;(W.__exNav={titles:{},busy:!1},W.__exNav.fix=()=>{let base=document.body&amp;&amp;document.body.dataset&amp;&amp;document.body.dataset.basepath||\&quot;\&quot;;document.querySelectorAll('.explorer-content .folder-container[data-folderpath$=\&quot;/'+VF+'/index\&quot;]').forEach(c=>{let a=c.querySelector(\&quot;.folder-button\&quot;);a&amp;&amp;a.hasAttribute(\&quot;href\&quot;)&amp;&amp;(a.removeAttribute(\&quot;href\&quot;),a.setAttribute(\&quot;role\&quot;,\&quot;button\&quot;));let outer=c.nextElementSibling,on=!!(outer&amp;&amp;outer.querySelector(\&quot;a.active\&quot;));on!==c.classList.contains(\&quot;vf-current\&quot;)&amp;&amp;c.classList.toggle(\&quot;vf-current\&quot;,on),c.dataset.vfSeen||(c.dataset.vfSeen=\&quot;1\&quot;,on&amp;&amp;outer&amp;&amp;outer.classList.add(\&quot;open\&quot;))}),document.querySelectorAll(\&quot;.explorer-content a.nav-file-title:not([title])\&quot;).forEach(a=>{let h2=String(a.getAttribute(\&quot;href\&quot;)||\&quot;\&quot;);base&amp;&amp;h2.indexOf(base)===0&amp;&amp;(h2=h2.slice(base.length)),h2=h2.replace(/^\\/+/,\&quot;\&quot;);let t=W.__exNav.titles[h2]||W.__exNav.titles[h2.normalize(\&quot;NFC\&quot;)]||a.textContent||\&quot;\&quot;;/^\\d+_/.test(t)&amp;&amp;(t=t.replace(/_/g,\&quot; \&quot;)),a.setAttribute(\&quot;title\&quot;,t)})},document.addEventListener(\&quot;click\&quot;,ev=>{let t=ev.target;if(!t||!t.closest)return;let c=t.closest('.folder-container[data-folderpath$=\&quot;/'+VF+'/index\&quot;]');if(!c||t.closest(\&quot;svg\&quot;))return;ev.preventDefault(),ev.stopPropagation();let outer=c.nextElementSibling;if(!outer)return;outer.classList.toggle(\&quot;open\&quot;);let collapsed=!outer.classList.contains(\&quot;open\&quot;),p=c.dataset.folderpath,arr=[];try{arr=JSON.parse(localStorage.getItem(\&quot;fileTree\&quot;)||\&quot;[]\&quot;)}catch{arr=[]}let i2=arr.findIndex(x=>x.path===p);i2>=0?arr[i2].collapsed=collapsed:arr.push({path:p,collapsed}),localStorage.setItem(\&quot;fileTree\&quot;,JSON.stringify(arr))},!0),new MutationObserver(()=>{W.__exNav.busy||(W.__exNav.busy=!0,setTimeout(()=>{W.__exNav.busy=!1,W.__exNav.fix()},0))}).observe(document.documentElement,{childList:!0,subtree:!0}),setTimeout(()=>W.__exNav.fix(),0)),W&amp;&amp;node.data&amp;&amp;node.data.slug&amp;&amp;node.data.title&amp;&amp;(W.__exNav.titles[node.data.slug]=String(node.data.title));let seg=(node.slugSegments||[]).map(s=>String(s).normalize(\&quot;NFC\&quot;));if(node.isFolder&amp;&amp;seg.length===1&amp;&amp;!node.isVirtual){let kids=node.children||[],pick=kids.filter(c=>!c.isFolder&amp;&amp;c.data&amp;&amp;/^\\d\\d_/.test(String(c.data.filePath||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).split(\&quot;/\&quot;).pop()||\&quot;\&quot;)&amp;&amp;!/^00_/.test(String(c.data.filePath||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).split(\&quot;/\&quot;).pop()||\&quot;\&quot;));if(pick.length>0){let C=node.constructor,vf=new C((node.slugSegments||[]).concat([VF]),null);vf.isFolder=!0,vf.isVirtual=!0,vf.displayName=\&quot;\\uC0B0\\uC5C5 \\uB9AC\\uD3EC\\uD2B8\&quot;,vf.children=pick,node.children=kids.filter(c=>pick.indexOf(c)&lt;0).concat([vf])}return}let i=seg.lastIndexOf(\&quot;\\uD574\\uC678\\uAE30\\uC5C5\&quot;);if(i>=0&amp;&amp;i&lt;seg.length-1){if(node.isFolder){let kid=(node.children||[]).find(c=>c.data&amp;&amp;c.data.filePath),nm2=kid?String(kid.data.filePath).split(\&quot;/\&quot;)[seg.length-1]:\&quot;\&quot;;nm2&amp;&amp;(node.displayName=nm2);return}let m=/^(\\d+)_/.exec(seg[seg.length-1]);if(!m)return;let t=String(node.data&amp;&amp;node.data.title||\&quot;\&quot;);node.displayName=m[1]+\&quot; \&quot;+t.split(\&quot; \\u2014 \&quot;)[0];return}if(node.isFolder||!node.data)return;let ps=String(node.data.filePath||\&quot;\&quot;).normalize(\&quot;NFC\&quot;).replace(/\\.md$/,\&quot;\&quot;).split(\&quot;/\&quot;);if(ps.length&lt;2)return;let sec=ps[0],nm=ps[ps.length-1];if(nm===\&quot;index\&quot;)return;let mm=/^(\\d+)_(.*)$/.exec(nm),num=mm?mm[1]:\&quot;\&quot;,body=mm?mm[2]:nm,KEEP=[\&quot;\\uBBF8\\uC6A9\\uC758\\uB8CC\&quot;];num===\&quot;00\&quot;&amp;&amp;/(^|_)index$/i.test(body)?body=sec+\&quot; \\uC2DC\\uC791\&quot;:(body.indexOf(sec+\&quot;_\&quot;)===0&amp;&amp;body.length>sec.length+1?body=body.slice(sec.length+1):body.indexOf(sec)===0&amp;&amp;body.length>sec.length&amp;&amp;KEEP.indexOf(body.split(\&quot;_\&quot;)[0])&lt;0&amp;&amp;(body=body.slice(sec.length)),body.length>sec.length+1&amp;&amp;body.slice(-(sec.length+1))===\&quot;_\&quot;+sec&amp;&amp;(body=body.slice(0,-(sec.length+1)))),node.displayName=((num?num+\&quot; \&quot;:\&quot;\&quot;)+body.replace(/_/g,\&quot; \&quot;)).trim()}&quot;}" data-quartz-plugin="explorer" data-quartz-component="Explorer"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-3" aria-label="탐색기"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>탐색기</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-3" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#" class="nav-file-title tree-item-self"></a></li></template><template id="template-folder"><li><div class="folder-container nav-folder-title tree-item-self"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon nav-folder-collapse-indicator collapse-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content tree-item-children"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs" data-quartz-plugin="breadcrumbs" data-quartz-component="Breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../설계/">설계</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>검증실 2026-12-10</a></div></nav><h1 class="article-title" data-quartz-plugin="article-title" data-quartz-component="ArticleTitle">검증실 2026-12-10</h1><p show-comma="true" class="content-meta" data-quartz-plugin="content-meta" data-quartz-component="ContentMeta"><time datetime="2026-12-09T16:18:33.000Z">2026년 12월 10일</time><span>26 min read</span></p></div></div><article class="popover-hint" data-quartz-plugin="content-page" data-quartz-component="ContentPage"><div class="markdown-preview-view markdown-rendered"><h1 id="검증실-2026-12-10">검증실 2026-12-10<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#검증실-2026-12-10" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>검토 대상: <code>데이터/gate.json</code>(2026-12-10 00:40 생성), <code>데이터/gate.py</code>, 판정 «미국·코스피 줄일 신호 켜짐(12/07부터), 기준 대비 −5%p».<br/>
+검토 시각: 2026-12-10 01시(KST). FOMC 결과(12/10 04시 KST 발표 예정)는 반영 전임.<br/>
+단위: CDS는 bp로 적음(1bp = 0.01%p).</p>
+<h2 id="1-결론">1. 결론<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#1-결론" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>판정 계산 자체는 맞음. gate.json의 숫자 13개를 FRED·야후·기사 원자료로 다시 계산해 모두 일치했고, 12/04·12/07 이틀 연속(오라클 CDS 1년 최고 + S&amp;P·코스피 200일선 밑)이라 지금 정의대로면 신호가 켜지는 게 맞음. 오라클 CDS를 빼면 2026년 들어 미국·코스피 줄일 신호는 하루도 켜지지 않았음.</li>
+<li>사용자가 알고 있어야 할 가장 큰 약점: 지금 신호는 «오라클 CDS가 그날 1년 최고를 새로 썼다»는 하루짜리 사건에 전부 걸려 있음. BAA(1.56%, 12/07)·HY(3.60%, 12/08)·IG(0.95%, 12/08)는 모두 11/25 고점보다 낮고, 오라클만 12/04 OpenAI 보도 이후 혼자 올랐음. 12/08 CDS 값은 아직 수집되지 않았는데(investing.com 최신 12/07) gate.py는 12/07 값을 그대로 이어 붙여 12/08·12/09도 켜진 것으로 셈. 12/08 종가가 390.5bp 밑이면 그날 신호는 꺼지는 것이었음.</li>
+<li>코드에서 고칠 곳 있음: 신호가 꺼지면 weight 함수가 바로 0%p를 돌려줘 규칙(«꺼지고 4주 뒤 2주마다 +5%p»)과 다름. 코스피 쪽은 미국 날짜 자료를 같은 날짜 한국 종가에 붙여 반나절 미래 정보를 씀(오늘 판정의 켜짐 여부는 그대로이고 시작일만 12/07 → 12/08). 자세한 내용은 6절.</li>
+<li>같은 정의를 2026년 전체에 적용해 보면(표본 밖 검증 아님) 코스피 신호가 11/25 종가 4,697.51에 켜졌는데, 이날이 6월 고점 이후 최저점이었음. 이후 12/09까지 +12.0%. 신호 하나로 팔면 바닥에서 판다는 규칙의 핵심 원칙에 가장 가까운 사례임.</li>
+</ul>
+<h2 id="2-숫자-대조-표">2. 숫자 대조 표<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#2-숫자-대조-표" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>항목</th><th>gate.json 값</th><th>재계산·대조 값</th><th>일치 여부</th></tr></thead><tbody><tr><td>S&amp;P500 종가 (12/08)</td><td>7,257.08</td><td>FRED SP500 7,257.08 / 야후 ^GSPC 7,257.08</td><td>일치</td></tr><tr><td>S&amp;P500 200일선 (12/08)</td><td>7,370.92 (−1.54%)</td><td>FRED 기준 7,370.92 / 야후 기준 7,370.92</td><td>일치</td></tr><tr><td>S&amp;P500 200일선 밑 일수</td><td>3일 (12/04·12/07·12/08)</td><td>FRED 12/03 7,405.98 > 200일선 7,365.08, 12/04부터 밑</td><td>일치</td></tr><tr><td>S&amp;P500 최신값 참고 (12/09)</td><td>반영 안 됨</td><td>야후 7,268.03, 200일선 7,372.81 (−1.42%), 4일째 밑</td><td>gate는 FRED·네이버 갱신 전이라 12/08까지임. 판정 영향 없음</td></tr><tr><td>코스피 종가 (12/09)</td><td>5,260.88</td><td>연합뉴스·뉴스1·서울경제 12/09 마감 5,260.88 (−67.53, −1.27%)</td><td>일치</td></tr><tr><td>코스피 200일선</td><td>6,517.05 (12/09, −19.28%)</td><td>야후 ^KS11 12/08 기준 6,518.35 = gate 내부 12/08 값 6,518.35</td><td>일치 (12/09는 야후 미반영이라 기사 종가로 대조)</td></tr><tr><td>BAA10Y (12/07)</td><td>1.56%</td><td>FRED 1.56%</td><td>일치</td></tr><tr><td>BAA10Y 1년 최고</td><td>1.85%</td><td>FRED 252영업일 최고 1.85% (2026-03-16)</td><td>일치</td></tr><tr><td>BAA10Y 20영업일 변화</td><td>−0.01%p</td><td>1.56 − 1.57(11/05) = −0.01%p</td><td>일치</td></tr><tr><td>STLFSI4 (11/27 주)</td><td>−0.143</td><td>FRED −0.1430</td><td>일치</td></tr><tr><td>실업수당 4주평균 (11/28 주)</td><td>194,000 / 52주 최저 194,000 / 1.0배</td><td>FRED ICSA 4주 (202,000·202,000·191,000·181,000) 평균 194,000, 52주 최저도 11/28 자신, 1.0배</td><td>일치</td></tr><tr><td>삼의 법칙 (2026-11)</td><td>−0.03</td><td>FRED SAHMREALTIME −0.03</td><td>일치</td></tr><tr><td>오라클 5년 CDS (12/07)</td><td>390.5bp</td><td>ORCL5Y.csv 390.5, 오늘 01시 API 재수집도 390.5 (12/08 값 없음)</td><td>일치</td></tr><tr><td>CDS 직전 1년 최고</td><td>377.75bp (12/04)</td><td>직전 251행 최고 377.75 (12/04), 그 전 최고 367.5 (11/25)</td><td>일치</td></tr><tr><td>CDS 20영업일 변화</td><td>+89.0bp</td><td>390.5 − 301.5 = +89.0</td><td>일치</td></tr><tr><td>CDS 12/04 다른 원천</td><td>377.75bp (investing)</td><td>Markit 384.87bp (+21.27, 로이터) / 주간동아 396.25bp (+27.5, 원천 표기 없음)</td><td>수준은 원천마다 2~5% 다름. 세 원천 모두 12/04 사상 최고라는 점은 같음</td></tr><tr><td>CDS 11/25 다른 원천</td><td>367.5bp (investing)</td><td>S&amp;P 자료 376.5bp (9fin)</td><td>수준 2.4% 다름, 둘 다 당시 최고</td></tr><tr><td>CDS 10/15 다른 원천</td><td>265.5bp (investing, 최고 아님)</td><td>S&amp;P·LSEG 288bp, 당시 사상 최고 (Securitas)</td><td>원천에 따라 그날 켜짐 여부가 달라짐</td></tr><tr><td>CDS 2025년 말</td><td>145bp (investing 12/31)</td><td>S&amp;P 자료 154bp (GuruFocus·야후)</td><td>수준 6% 다름</td></tr><tr><td>오라클 CDS 12/08·12/09</td><td>12/07 값 이어 붙임</td><td>확인 못 함 (investing 미갱신, 기사 검색 안 나옴)</td><td>확인 못 함</td></tr><tr><td>신호 시작일·비중</td><td>미국·코스피 12/07, −5%p</td><td>같은 코드 재실행 결과 동일. bdate 12/07~12/10 4일 → n=3 → −5%p</td><td>일치</td></tr></tbody></table></div>
+<p>출처 URL</p>
+<ul>
+<li>로이터 12/04: <a href="https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/" class="external external-link">https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>주간동아 12/09: <a href="https://weekly.donga.com/List/article/all/11/6494953/1" class="external external-link">https://weekly.donga.com/List/article/all/11/6494953/1<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>9fin 11/25: <a href="https://www.9fin.com/insights/oracle-coreweave-default-ai" class="external external-link">https://www.9fin.com/insights/oracle-coreweave-default-ai<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>Securitas 10/15: <a href="https://www.securitasglobal.com/risk-perspectives/oracle-cds-record-288-basis-points-ai-debt/" class="external external-link">https://www.securitasglobal.com/risk-perspectives/oracle-cds-record-288-basis-points-ai-debt/<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>코스피 12/09: <a href="https://www.yna.co.kr/amp/view/AKR20261209134300008" class="external external-link">https://www.yna.co.kr/amp/view/AKR20261209134300008<svg aria-hidden="true" class="external-icon" style="max-width:0.8em;max-height:0.8em;" viewBox="0 0 512 512"><path d="M320 0H288V64h32 82.7L201.4 265.4 178.7 288 224 333.3l22.6-22.6L448 109.3V192v32h64V192 32 0H480 320zM32 32H0V64 480v32H32 456h32V480 352 320H424v32 96H64V96h96 32V32H160 32z"></path></svg></a></li>
+<li>FRED: <code>fredgraph.csv?id=SP500, BAA10Y, STLFSI4, ICSA, SAHMREALTIME, BAMLH0A0HYM2, BAMLC0A0CM, BAMLC0A4CBBB</code> (cosd=2024-01-01, 12/10 01시 수집)</li>
+</ul>
+<h3 id="gatepy와-백테스트-정의-한-줄씩-대조">gate.py와 백테스트 정의 한 줄씩 대조<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#gatepy와-백테스트-정의-한-줄씩-대조" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>gate.py 3행 주석은 «r2_credit.py와 글자 그대로 같게»라고 하지만 실제로는 아래가 다름. 오늘 값은 모두 문턱에서 멀어 판정은 안 바뀌고, 과거 시작일과 앞으로 문턱 근처에서 차이가 날 수 있음.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table id="gspc"><thead><tr><th>항목</th><th>r2_credit.py (줄)</th><th>gate.py (줄)</th><th>차이</th></tr></thead><tbody><tr><td>추세</td><td>14행 <code>P.reindex(I)&lt;ma</code>, P=야후 </td><td>34·39행 FRED SP500+네이버, <code>px &lt; rolling(200).mean()</code></td><td>식은 같음. 원천만 다르고 값도 같음</td></tr><tr><td>BAA 1년 최고</td><td>5·10행 BAA를 S&amp;P 거래일에 ffill한 뒤 <code>rolling(252).max()</code></td><td>48행 BAA 자체 날짜로 <code>rolling(252, min_periods=200)</code></td><td>창 길이를 세는 날짜가 다름(채권 휴장일 차이). min_periods 다름</td></tr><tr><td>BAA 20일 변화</td><td>10행 S&amp;P 거래일 기준 <code>diff(20)</code></td><td>49행 BAA 날짜 기준 <code>diff(20)</code></td><td>위와 같은 날짜 차이</td></tr><tr><td>STLFSI</td><td>8행 관측일 +6일(발표 지연)</td><td>50·51행 관측일 그대로</td><td>지연 반영 없음</td></tr><tr><td>실업수당</td><td>7행 관측일 +5일</td><td>59~62행 관측일 그대로</td><td>지연 반영 없음. 식은 같음</td></tr><tr><td>삼의 법칙</td><td>6행 월말 +7일</td><td>63·64행 월초 관측일 그대로</td><td>약 5주 앞당겨 씀</td></tr><tr><td>이틀 연속</td><td>r2_credit.py에는 없음. r2_quant.py 29행 <code>confirm(n=2)</code>에 있음</td><td>84·85행</td><td>규칙 문장과는 같음. 출처 파일만 다름</td></tr><tr><td>주 1회 −5%p, 최대 −15%p</td><td>r2_credit2.py 3~14행 run2: 켜진 날 5일마다 −5%p, 꺼져도 비중 유지, 꺼지고 20일 뒤 10일마다 +5%p</td><td>107~112행 weight: 시작일부터 영업일 수로 계산, 꺼지면 0</td><td>꺼진 뒤 동작이 다름(6절 오류 1). run2 검증은 STLFSI>0.5 기준이었음(r2_credit2.py 23행), 규칙은 >1</td></tr><tr><td>오라클 CDS</td><td>없음</td><td>54~56행</td><td>예외라 원래 없음</td></tr></tbody></table></div>
+<h3 id="휴일-오류값-제거가-판정에-주는-영향">휴일 오류값 제거가 판정에 주는 영향<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#휴일-오류값-제거가-판정에-주는-영향" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>제거된 4개는 2026-01-01 82.2, 05-04 85.0, 05-25 85.1, 08-31 85.0bp. 모두 앞뒤보다 낮은 값이라 «1년 최고» 계산에 들어갈 일이 없음. 날짜를 보면 미국 휴일이 아니라 영국 휴일(신정·5월 초·5월 말·8월 말 공휴일)과 겹침.</li>
+<li>원본(_raw)으로 다시 계산해도 12/04·12/07 켜짐, 2026년 켜진 날 37일로 같음. 252행 창 시작일만 2025-12-15 → 2025-12-19로 4행 밀림.</li>
+<li>판정 영향 없음. 다만 지금 제거 규칙은 «앞뒤보다 33% 넘게 높은 하루치»도 지움. 실제로 하루에 33% 넘게 튀는 날이 오면 그날 신호가 빠짐(지금까지 그런 날은 없었음).</li>
+</ul>
+<h3 id="날짜가-섞이는-부분">날짜가 섞이는 부분<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#날짜가-섞이는-부분" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>미국 몫: S&amp;P와 CDS가 같은 미국 날짜라 문제 없음. 다만 12/08 S&amp;P에는 12/08 CDS가 없어 12/07 값을 이어 씀(오류 2).</li>
+<li>코스피 몫: 한국 날짜 d의 종가(15:30 KST)에 미국 날짜 d의 CDS 종가(한국 시각 d+1 새벽)를 붙임. 12/04 코스피 장 마감 시점에는 12/04 CDS를 알 수 없었음. 미국 자료를 하루 늦춰 붙이면 코스피 켜짐은 12/07(미국 12/04 값)·12/08(미국 12/07 값) 이틀로 12/08에 시작함. 오늘 상태(켜짐, −5%p)는 같고 다음 −5%p 날짜가 하루 늦어짐(오류 3).</li>
+</ul>
+<h3 id="주-1회-5p-계산">주 1회 −5%p 계산<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#주-1회-5p-계산" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>규칙 문장(«확정 −5%p, 계속 켜져 있으면 주 1회 −5%p, 최대 −15%p»)과 켜져 있는 동안의 계산은 맞음. 12/07 시작 기준으로 12/14(월)에 −10%p, 12/21(월)에 −15%p가 되려면 그때까지 매일 켜져 있어야 함.</li>
+<li>지금 CDS 조건은 «그날 1년 최고를 새로 씀»이라, 주 1회 추가 −5%p가 붙으려면 CDS가 5영업일 연속 사상 최고를 새로 써야 함. 2026년에 CDS 조건이 켜진 날은 242일 중 39일(16%)이었고, 미국 신호가 켜진 날은 7일, 코스피도 7일뿐이었음.</li>
+<li>오늘(12/10 KST) 기준 영업일 수를 셀 때 한국 날짜를 쓰기 때문에, 12/14 KST 아침에는 미국 12/14 장이 열리기 전인데도 −10%p로 바뀜. 휴장일(예: 12/25)도 영업일로 셈. 둘 다 작은 차이임.</li>
+</ul>
+<h2 id="3-이-해석이-틀릴-수-있는-곳">3. 이 해석이 틀릴 수 있는 곳<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#3-이-해석이-틀릴-수-있는-곳" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="오라클-한-회사의-사정일-수-있음">오라클 한 회사의 사정일 수 있음<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#오라클-한-회사의-사정일-수-있음" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>12/04 급등 원인은 WSJ의 OpenAI 4분기 매출 목표 약 20% 미달 보도임(로이터 12/04). 오라클 주가는 그날 −7.8%, 회사 채권 금리(2031년물 8.47%)도 사상 최고였음. 오라클은 OpenAI 의존도가 큰 회사라 시장 전체가 아니라 오라클 거래처 문제로 읽을 수 있음. OpenAI가 남은 계약 잔고(RPO) 6,380억 달러의 약 절반임(Securitas 10/15 인용).</li>
+<li>같은 기간 시장 전체 신용은 고점을 낮춤. HY 스프레드 3.77%(11/25, 1년 최고) → 3.60%(12/08), IG 0.99%(11/25) → 0.95%(12/08), BBB 1.24%(11/25) → 1.20%(12/08), BAA 1.56%(12/07, 1년 최고 1.85%보다 0.29%p 낮음). 시장 전체가 11/25에 최고였고 그 뒤 오라클만 더 올랐음. 판정 규칙이 백테스트로 고른 신용 지표(BAA·STLFSI)는 모두 꺼져 있음.</li>
+<li>오라클 신용등급은 S&amp;P 기준 BBB−로 투자등급 맨 아래임(로이터 12/04). 한 단계만 내려가도 투자등급 펀드의 강제 매도 대상이 되므로, 이 등급 근처의 CDS는 등급 강등 위험을 크게 반영함. 투자등급 전체의 신용 위험과는 다른 문제일 수 있음.</li>
+</ul>
+<h3 id="1년-최고가-사실상-사상-최고라-오르는-내내-자주-켜짐">«1년 최고»가 사실상 «사상 최고»라 오르는 내내 자주 켜짐<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#1년-최고가-사실상-사상-최고라-오르는-내내-자주-켜짐" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>기록은 2025-09-01(43.25bp)부터임. 2025-09 43bp → 2025-12 145bp → 2026-06 172bp → 2026-09 242.5bp → 2026-12-07 390.5bp로 15개월 동안 약 9배가 됐음. 2026-08-25(252번째 행) 이전에는 기록이 252행이 안 돼 «1년 최고»가 «기록 시작 이후 최고»였음.</li>
+<li>이렇게 한 방향으로 오르는 동안에는 새 최고가 자주 나옴. 2026년 1~3월(13일), 7~10월(20일), 11~12월(4일) 등 37일 켜졌음. 지금 CDS 조건은 신용이 «계속 나빠지는 중»과 «급히 나빠짐»을 구분하지 못함.</li>
+<li>같은 정의를 2026년에 대입하면(지금 규칙을 과거에 덮어씌운 것이라 검증이 아님) 미국 신호는 3/20(S&amp;P 6,506.5)·3/25(6,591.9)에 켜졌는데 그 뒤 63영업일 수익률이 각각 +14.9%·+11.6%였음. 3월에 줄였으면 반등을 놓쳤음.</li>
+</ul>
+<h3 id="코스피는-이미-크게-빠진-뒤임">코스피는 이미 크게 빠진 뒤임<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#코스피는-이미-크게-빠진-뒤임" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>코스피는 6/22 고점 9,114.55에서 11/25 4,697.51까지 −48.5% 빠졌고, 12/09 5,260.88은 고점 대비 −42.3%, 저점 대비 +12.0%, 200일선보다 −19.3%임. 200일선 밑 42일째임.</li>
+<li>같은 정의를 대입하면 코스피 신호는 11/25 종가 4,697.51에 켜졌음. 이날이 6월 고점 이후 최저 종가였음. 판정 규칙의 «한계»에도 «코스피 6~11월 하락은 어떤 지표로도 막지 못했다»고 적혀 있음. 하락 대부분이 지난 뒤 켜지는 신호는 바닥 근처 매도가 되기 쉬움.</li>
+<li>반대로 10/14(6,008.8)·10/19(5,768.0)에도 켜졌는데 그 뒤 63영업일 최저가 각각 −21.8%·−18.6%였음. 같은 신호가 10월에는 맞았고 11월 말에는 바닥이었음. 4번뿐이라 어느 쪽인지 판단할 근거가 없음.</li>
+</ul>
+<h3 id="원천에-따라-숫자와-켜짐-여부가-달라짐">원천에 따라 숫자와 켜짐 여부가 달라짐<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#원천에-따라-숫자와-켜짐-여부가-달라짐" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>12/04 하루만 봐도 investing 377.75bp, Markit 384.87bp, 주간동아 396.25bp로 세 값이 다름. 10/15에는 S&amp;P·LSEG 기준으로 사상 최고(288bp)였지만 investing 기준(265.5bp)으로는 최고가 아니었음. 문턱이 «최고 경신»이라 몇 bp 차이로도 그날 켜짐 여부가 바뀜.</li>
+<li>investing.com 자료에는 영국 휴일에 82~85bp 같은 엉뚱한 값이 섞여 있고, 12/08 값은 12/10 01시에도 올라오지 않았음. 판정 원천으로는 갱신이 느리고 품질이 고르지 않음.</li>
+</ul>
+<h3 id="12월-일정이-cds를-크게-흔들-수-있음">12월 일정이 CDS를 크게 흔들 수 있음<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#12월-일정이-cds를-크게-흔들-수-있음" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>오라클 회계 2분기 실적이 12월 중순(로이터, 일부 매체는 12/14) 나옴. 실적 하나로 CDS가 크게 오르거나 내릴 수 있어, 회사 사정이 그대로 매크로 판정을 켜고 끄게 됨.</li>
+<li>FOMC는 12/09~10 0.25%p 인상이 예상됨(주간동아 12/09). 금리 인상은 시장 전체 요인이라 BAA·HY로 잡히는 게 맞음.</li>
+</ul>
+<h3 id="신호가-하루-만에-꺼질-수-있음">신호가 하루 만에 꺼질 수 있음<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#신호가-하루-만에-꺼질-수-있음" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li>지금 정의로는 다음 CDS 종가가 390.5bp에 못 미치면 그날 CDS 조건이 꺼짐. 12/08 값이 없어 확인 못 함. 꺼지면 «−5%p 줄였다가 바로 꺼짐»이 되고, gate.py는 이때 0%p를 보여줌(규칙은 4주 유지).</li>
+</ul>
+<h2 id="4-cds-조건을-뒷받침하는-근거">4. CDS 조건을 뒷받침하는 근거<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#4-cds-조건을-뒷받침하는-근거" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>오라클만의 문제가 아니라 AI 인프라에 돈을 빌린 회사 전반으로 번지고 있음. 11/25 CoreWeave CDS 1,447bp(사상 최고), SoftBank 501bp(2년 최고), 오라클 376.5bp(사상 최고, 모두 S&amp;P 자료, 9fin 11/25). 10/15에도 CoreWeave 1,000bp 이상, SoftBank 424bp(Securitas).</li>
+<li>시장 전체 신용도 함께 움직였음. HY 스프레드는 1년 최저 2.60%에서 12/08 3.60%로 1.0%p 올랐고 20영업일 변화도 +0.30%p임(FRED BAMLH0A0HYM2). 11/20 CDX 투자등급 지수가 장중 65.5bp로 3월 말 이후 최고였음(briefs.co 11/20). 오라클이 아주 혼자 움직인 건 아님.</li>
+<li>사모신용 쪽도 약함. BDC ETF(BIZD)는 12/09 11.97달러로 1년 최고 15.05달러(2025-12-10) 대비 −20.5%, 20영업일 −5.7%임(kr_latest.json, 야후).</li>
+<li>화자(장호진, 12/08 방송)는 유일한 걱정으로 크레딧을 꼽았고, 근거로 «금리가 내려도 오라클 CDS가 계속 오름», «OpenAI 수익화·자금 조달 우려가 네오클라우드로 번짐», «PIK 대출로 연체가 가려짐»을 들었음(<code>자료_보관/장호진 여의도 인사이트 2026-12-08.md</code>, 35:01·38:56·39:15).</li>
+<li>BAA는 1994년 이후 백테스트용으로 고른 지표라 오래 쓸 수 있지만, 이번처럼 특정 업종 차입이 문제일 때는 늦게 반응할 수 있음. 오라클 CDS는 그 공백을 메우는 선행 지표 역할을 할 수 있음. 다만 이 주장을 확인할 백테스트는 없음.</li>
+<li>2026년 10월 코스피 두 번의 켜짐(10/14, 10/19)은 이후 −19~−22% 추가 하락 전이었음.</li>
+</ul>
+<h2 id="5-꺼지는-조건">5. 꺼지는 조건<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#5-꺼지는-조건" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>지금 정의(gate.py 55·56행: 그날 CDS ≥ 최근 252행 최고)로 계산한 값임.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>무엇이</th><th>얼마면</th><th>결과</th></tr></thead><tbody><tr><td>오라클 CDS 다음 종가</td><td>390.5bp 미만 (12/07 최고)</td><td>그날 CDS 조건 꺼짐. 390.5bp 이상이어야 계속 켜짐</td></tr><tr><td>390.5bp가 창에서 빠지는 때</td><td>252행 뒤, 약 2027-12</td><td>그 전까지는 390.5bp가 계속 문턱임</td></tr><tr><td>미국 신호 전체</td><td>CDS 꺼짐 + BAA 1.85% 미만이고 20일 변화 +0.25%p 미만(20영업일 전 1.57% 기준 1.82% 미만) + STLFSI 1 이하 + 고용 꺼짐</td><td>하루 꺼지면 이틀 연속 조건이 깨져 신호 꺼짐</td></tr><tr><td>미국 추세</td><td>S&amp;P500 종가가 200일선(12/09 야후 기준 7,372.81, 12/09 종가 대비 +1.44%) 위</td><td>신용과 상관없이 미국 신호 꺼짐</td></tr><tr><td>코스피 추세</td><td>코스피 종가가 200일선(12/09 6,517.05, 12/09 종가 대비 +23.9%) 위</td><td>코스피 신호 꺼짐. 가까운 시일 안에는 어려움</td></tr></tbody></table></div>
+<p>제안(백테스트 없음, 사용자 판단용)</p>
+<ul>
+<li>지금 정의는 «최고를 새로 쓴 날만 켜짐»이라 하루 단위로 자주 켜졌다 꺼짐. 이건 BAA 정의와 같은 방식이라 일관성은 있음.</li>
+<li>«계속 켜져 있는 상태»로 바꾸려면 예: «CDS가 1년 최고의 95% 이상이면 켜짐» → 지금 문턱 371.0bp 밑이면 꺼짐. 2026년에 대입하면 CDS 켜진 날 37일 → 99일, 미국 신호 켜진 날 7일 → 17일, 코스피 7일 → 20일로 늘어남(코스피는 11/19 시작, 바닥 근처 매도 기간이 길어짐). 90%면 351.5bp, 켜진 날 144일.</li>
+<li>늘리는 쪽 정의는 바닥 매도 위험을 키우므로 지금 정의를 유지하되, 아래 두 가지를 함께 보는 쪽이 안전해 보임: (1) CDS 자료가 1영업일 넘게 늦으면 그날은 «모름»으로 두고 켜짐으로 세지 않음, (2) 실적 발표일(12월 중순) 전후 이틀은 CDS 움직임을 회사 사정으로 따로 적음.</li>
+</ul>
+<h2 id="6-코드-오류">6. 코드 오류<a role="anchor" aria-hidden tabindex="-1" data-no-popover href="#6-코드-오류" class="internal internal-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>오류 1. 신호가 꺼지면 비중이 바로 0%p로 돌아감</p>
+<ul>
+<li>파일·줄: <code>데이터/gate.py</code> 107~112행 <code>weight()</code>, 94~104행 <code>first_on_streak()</code>.</li>
+<li>내용: 신호가 꺼지면 <code>since=None</code>이라 weight가 0을 돌려줌. 규칙은 «꺼지고 4주가 지나면 2주마다 +5%p», 백테스트 run2(r2_credit2.py 3~14행)도 꺼져도 비중을 유지함. 다시 켜질 때도 gate는 −5%p부터 새로 시작하지만 run2는 남아 있던 비중에서 −5%p를 더함.</li>
+<li>영향: 12/08 CDS가 390.5bp 밑이면 다음 실행에서 «기준 대비 0%p»로 표시돼 규칙과 다른 안내가 나감.</li>
+<li>고치는 법: 2026-01-01부터 날짜별로 run2와 같은 상태 기계를 돌려 비중을 계산함. 켜진 날: <code>on_n % 5 == 0</code>이면 <code>cur = max(-15, cur-5)</code>, <code>on_n += 1</code>. 꺼진 날: <code>on_n = 0</code>, <code>off += 1</code>, <code>off >= 20</code>이고 <code>(off-20) % 10 == 0</code>이면 <code>cur = min(0, cur+5)</code>. 마지막 날 cur를 weight_pp로 씀.</li>
+</ul>
+<p>오류 2. 오래된 자료를 이어 붙여 켜짐으로 셈</p>
+<ul>
+<li>파일·줄: <code>gate.py</code> 71~72행 <code>ff()</code>, 77행 <code>credit_cds = ff(cds_hi)</code>.</li>
+<li>내용: CDS 마지막 값이 12/07인데 12/08(미국)·12/08·12/09(코스피)에 그대로 이어 붙임. 수집이 계속 실패해도 마지막 «켜짐»이 끝없이 이어짐(fetch_cds.sh는 실패 시 기존 CSV를 그대로 둠).</li>
+<li>고치는 법: <code>ff()</code>에 <code>limit</code> 인자를 둬 CDS는 1영업일까지만 이어 붙이고(<code>.ffill(limit=1)</code> 후 나머지는 False 대신 «모름» 표시), gate.json에 <code>ORCL_CDS.stale_days</code>(마지막 CDS 날짜와 S&amp;P 마지막 날짜 사이 영업일 수)를 넣어 리포트에 보이게 함.</li>
+</ul>
+<p>오류 3. 코스피에 미국 날짜 자료를 같은 날짜로 붙임</p>
+<ul>
+<li>파일·줄: <code>gate.py</code> 66~79행(idx를 미국·한국 날짜 합집합으로 만들고 ffill), 89·91행.</li>
+<li>내용: 한국 날짜 d에 미국 날짜 d의 CDS·BAA 값을 씀. 한국 장 마감 때는 알 수 없는 값임. 이번에는 코스피 시작일이 12/07로 하루 이르게 나옴(맞게 하면 12/08).</li>
+<li>고치는 법: 코스피용 신용·고용 계열은 미국 날짜를 하루 늦춰 붙임. 예: <code>credK = credit_us_series.shift(1, freq='B')</code>를 만들어 ksp 날짜에 <code>reindex(..., method='ffill')</code>하고 rawK에 씀.</li>
+</ul>
+<p>오류 4. 발표 지연을 백테스트처럼 반영하지 않음 (주석과 실제 불일치)</p>
+<ul>
+<li>파일·줄: <code>gate.py</code> 3행 주석, 50행(STLFSI), 59~64행(실업수당·삼의 법칙), 48행(BAA 날짜·min_periods).</li>
+<li>내용: r2_credit.py 6~8행은 STLFSI +6일, 실업수당 +5일, 삼의 법칙 월말 +7일 늦춰 붙이지만 gate.py는 관측일 그대로 씀. 오늘 값(STLFSI −0.143, 4주평균 1.0배, 삼 −0.03)은 문턱에서 멀어 판정은 같음. 문턱 근처에서는 신호 시작일이 백테스트보다 며칠~5주 이르게 나옴.</li>
+<li>고치는 법: r2_credit.py 6~8행의 날짜 이동을 그대로 옮기고, BAA는 S&amp;P 거래일에 ffill한 뒤 <code>rolling(252)</code>(min_periods 없이)로 계산. 주석의 «글자 그대로»는 고친 뒤에만 남김.</li>
+</ul>
+<p>작은 차이(고치지 않아도 오늘 판정 영향 없음)</p>
+<ul>
+<li>111행 <code>dt.date.today()</code>가 한국 날짜라 미국 장보다 하루 먼저 영업일이 늘어나고, <code>pd.bdate_range</code>는 미국·한국 휴장일을 영업일로 셈.</li>
+<li>55행 CDS 252행 창에 영국 휴일 행이 섞여 미국 252영업일과 몇 행 다름.</li>
+<li>80·81행 pandas FutureWarning(fillna 다운캐스트). 지금은 동작하지만 pandas 버전이 오르면 값이 바뀔 수 있어 <code>.infer_objects(copy=False)</code> 또는 <code>astype(float)</code> 뒤 처리 권장.</li>
+</ul>
+<p>확인 못 한 것</p>
+<ul>
+<li>오라클 CDS 12/08·12/09 종가: investing 미갱신, 다른 공개 원천에서 찾지 못함.</li>
+<li>주간동아 396.25bp의 자료 원천.</li>
+<li>오라클 실적 발표 정확한 날짜(로이터는 «12월 중순», 한 매체는 12/14).</li>
+</ul></div></article><hr/><div class="page-footer"></div></div><div class="right sidebar" data-sidebar-mode="fit"><div class="graph" data-quartz-plugin="graph" data-quartz-component="Graph"><h3>그래프 뷰</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc" data-quartz-plugin="table-of-contents" data-quartz-component="TableOfContents"><button type="button" class="toc-header" aria-controls="toc-3" aria-expanded="true"><h3>목차</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-0" class="toc-content overflow"><li class="depth-0"><a href="#검증실-2026-12-10" data-for="검증실-2026-12-10">검증실 2026-12-10</a></li><li class="depth-1"><a href="#1-결론" data-for="1-결론">1. 결론</a></li><li class="depth-1"><a href="#2-숫자-대조-표" data-for="2-숫자-대조-표">2. 숫자 대조 표</a></li><li class="depth-1"><a href="#3-이-해석이-틀릴-수-있는-곳" data-for="3-이-해석이-틀릴-수-있는-곳">3. 이 해석이 틀릴 수 있는 곳</a></li><li class="depth-1"><a href="#4-cds-조건을-뒷받침하는-근거" data-for="4-cds-조건을-뒷받침하는-근거">4. CDS 조건을 뒷받침하는 근거</a></li><li class="depth-1"><a href="#5-꺼지는-조건" data-for="5-꺼지는-조건">5. 꺼지는 조건</a></li><li class="depth-1"><a href="#6-코드-오류" data-for="6-코드-오류">6. 코드 오류</a></li><li class="overflow-end"></li></ul></div><div class="backlinks" data-quartz-plugin="backlinks" data-quartz-component="Backlinks"><h3>백링크</h3><ul id="list-0" class="overflow"><li><a href="../" class="internal">매크로 노트</a></li><li><a href="../자료/기준-자료-모음" class="internal">기준 자료 모음</a></li><li class="overflow-end"></li></ul></div></div><footer class data-quartz-plugin="footer" data-quartz-component="Footer"><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v5.1.0</a> © 2026</p><ul></ul></footer></div></div></body><script src="../static/resource-after-e13fffa1.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-8b336f9a.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-baba652b.js" type="application/javascript" data-persist="true"></script><script src="../static/resource-after-b151bd49.js" type="module" data-persist="true"></script><script src="../postscript-e0150670.js" type="module" data-persist="true"></script></html>
